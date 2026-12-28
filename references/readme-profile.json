@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 049｜Woodcut Mark: carves the photo's subject into one limited-colour woodcut or linocut print floating on warm paper — only the outline, proportions, light-and-dark areas and key structure kept, with hesitant knife lines, uneven widths, fuzzy and broken edges, dry-brush gaps, missed ink and coarse grain, fading out at the edges with no rectangular frame. Soft, bright matte inks in light tones (cream, pale pink, mist green, light blue, soft yellow, peach, mint, coral) layered from the photo's colours. A one-to-three-word title and a few tiny typewriter notes, no fixed year. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-049 or asks for woodcut, linocut, block print or hand-carved relief print look from a photo.",
-  "short_description": "木刻印记：把照片主体刻成一枚清新柔和、刀痕朴拙的限色木刻版画，压印在暖纸上",
+  "short_description": "浅彩漏墨印·套色木刻·棉布茶巾：把照片主体刻成一枚清新柔和、刀痕朴拙的限色木刻版画，压印在暖纸上",
   "zh-CN": {
-    "name": "木刻印记",
+    "name": "浅彩漏墨印·套色木刻·棉布茶巾",
+    "old_name": "木刻印记",
+    "open": "一提木刻版画，大家常想到黑沉沉的硬线条。这款偏拿毛边和漏墨，印出了一身浅粉、雾蓝。",
+    "points": [
+      {
+        "title": "白刀痕把黑毛衣刻松了",
+        "text": "戴黑帽的橘猫那张，原图里的帽子和毛衣黑得发沉，成品把黑色换成了灰蓝，还顺着织纹刻满了白线。深色块被白刻痕切开，厚毛衣立马蓬松起来，看着也透气，不再发闷。",
+        "sample": "sample-03.jpg"
+      },
+      {
+        "title": "大字跟衣帽对上了色",
+        "text": "这款的大字从来不乱配色。捧水杯的小孩那张，雾蓝字专门去对蓝帽子，暖橘的字又把毛衣袖接住了。字和画共用一套浅墨，左右隔空搭上了话，看着就是一整块版。",
+        "sample": "sample-04.jpg"
+      }
+    ],
+    "trick": "想让木刻留住刻痕，又不显得老旧发暗，诀窍是笔触要写糙，配色却得浅。刻痕把毛边和漏墨写明白，油墨再把原图提亮成浅粉、雾蓝。拿粗刀口去印浅墨，手作感有了，画面也清透。",
+    "trick_prompt": "暖白纸面上的限色木刻版画，以粗拙刀痕、漏墨颗粒和断续毛边概括主体；色彩从原图提亮为哑光浅彩，配同色漏墨大字。",
+    "when": "日常照片就能用：炸毛的小狗、戴帽子的猫、捧杯的小孩，或者窗边的夜景剪影。",
     "tagline": "把照片里最动人的那部分，刻成一枚清新柔和的限色木刻版画。",
     "look": "主体被删去复杂背景，只留下决定识别度的轮廓、比例、明暗分区和关键结构，像用刻刀一刀一刀刻出来：线条有迟疑、粗细不均、边缘发毛、局部断裂，色块带干刷、漏印、缺墨和粗颗粒。版画悬在大片温暖纸白中间，边缘靠缺墨和纸色透底慢慢消失，没有矩形边框。颜色从照片出发，转成奶油白、浅粉、雾绿、浅蓝、嫩黄、淡橙、薄荷绿这类明亮柔和的哑光油墨，层层套印。文字是一个 1 到 3 个词的标题，加几个打字机体小字。",
     "traits": ["木刻", "刀痕", "哑光套印", "暖纸", "不完整边缘"],
