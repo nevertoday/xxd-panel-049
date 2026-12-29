@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 049｜Woodcut Mark
+# XXD Panel 049｜Pale Patchy Ink · Woodcut Print · Cotton Tea Towel
 
 **Carves the most moving part of your photo into a fresh, soft limited-colour woodcut print.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Most people hear “woodcut print” and picture heavy black ink and hard lines. This one leans on fuzzy edges and patchy ink instead, printed in pale pink and misty blue.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2091453089954070791"><img src="./assets/examples/sample-03.jpg" alt="White knife marks open up the black jumper"></a><br><strong>White knife marks open up the black jumper</strong><br>In the one with the ginger cat in a black hat, the original hat and jumper are a heavy, dull black. The print swaps that black for grey-blue and fills both with white lines carved along the knit. Once those white knife marks break up the dark blocks, the thick jumper suddenly looks fluffy and airy instead of heavy and stifling.</td>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2091453089954070791"><img src="./assets/examples/sample-04.jpg" alt="The big type matches the clothes"></a><br><strong>The big type matches the clothes</strong><br>In the one with the child holding a glass of water, you can see that this style never picks random colours for its big type. The misty blue “Little” answers the blue hat, and the warm orange “Wonder” picks up the jumper sleeves. Because the words and the drawing share the same pale inks, the left and right sides talk across the gap and feel like one single block.</td>
+  </tr>
+</table>
+
+**Steal this trick:** To keep the carved marks in a woodcut print without it looking old and gloomy, ask for rough strokes and a pale palette. For the carved texture, spell out the fuzzy edges and patchy ink; for the ink, ask for the photo's colours to be lifted into pale pink and misty blue. Pairing coarse carving with pale ink keeps the handmade feel, while the picture stays light and clear.
+
+Copy this line:
+
+> A limited-colour woodcut print on warm white paper, summarising the subject with rough, rustic knife marks, patchy-ink grain, and broken fuzzy edges; colours lifted from the original photo into matte pale tones, paired with large lettering in the same patchy ink.
+
+**When to use it:** Everyday photos work well: a puppy with wild fur, a cat in a hat, a child holding a cup, or a night-time silhouette by a window.
+
+**Formerly:** Woodcut Mark<br>**Keywords:** Woodcut · Knife marks · Matte layered inks · Warm paper · Unfinished edges
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 049 prompt.
 
-- **What it looks like:** The subject loses its busy background and keeps only the outline, proportions, light-and-dark areas and key structure that make it recognisable, as if cut stroke by stroke with a knife: lines hesitate, vary in width, fray at the edges and break off, while colour areas show dry-brush gaps, missed ink and coarse grain. The print floats in wide warm paper white and fades out at its edges through missing ink and paper showing through, with no rectangular frame. Colours start from the photo and become bright, soft matte inks such as cream, pale pink, mist green, light blue, soft yellow, peach and mint, printed in layers. Text is a one-to-three-word title with a few small typewriter notes.
-- **Keywords:** Woodcut · Knife marks · Matte layered inks · Warm paper · Unfinished edges
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
